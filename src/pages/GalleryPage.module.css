@@ -68,8 +68,16 @@
     padding-top: 6.5rem;
   }
 
+  .header h1 {
+    font-size: clamp(2.4rem, 9vw, 3.1rem);
+  }
+
+  .header p {
+    font-size: 1.15rem;
+  }
+
   .grid {
-    columns: 2 135px;
+    columns: 2 170px;
     column-gap: 0.75rem;
   }
 

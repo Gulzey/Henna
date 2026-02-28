@@ -27,6 +27,12 @@ body {
   color: var(--text);
 }
 
+@media (max-width: 640px) {
+  body {
+    font-size: 18px;
+  }
+}
+
 a {
   color: inherit;
 }

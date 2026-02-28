@@ -77,3 +77,32 @@
     opacity: 1;
   }
 }
+
+@media (max-width: 640px) {
+  .hero {
+    width: min(94%, 520px);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.8rem, 13vw, 4rem);
+  }
+
+  .buttons {
+    gap: 0.95rem;
+  }
+
+  .buttons a {
+    min-width: 178px;
+    padding: 1rem 1.5rem;
+    font-size: 1.18rem;
+  }
+
+  .infoCard {
+    width: min(94%, 580px);
+    padding: 1.35rem;
+  }
+
+  .infoCard p {
+    font-size: 1.15rem;
+  }
+}
