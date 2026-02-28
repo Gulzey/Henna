@@ -1,0 +1,49 @@
+.wrap {
+  position: fixed;
+  top: 1.4rem;
+  width: 100%;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.nav {
+  margin: 0 auto;
+  width: max-content;
+  display: flex;
+  gap: 1.2rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 999px;
+  background: rgba(20, 14, 10, 0.28);
+  backdrop-filter: blur(8px);
+  pointer-events: auto;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #fff9f4;
+  letter-spacing: 0.04em;
+  font-size: 1.02rem;
+  transition: transform 220ms ease, opacity 220ms ease;
+}
+
+.nav a:hover {
+  transform: translateY(-1px);
+  opacity: 0.86;
+}
+
+.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .nav {
+    gap: 0.75rem;
+    padding: 0.5rem 0.85rem;
+  }
+
+  .nav a {
+    font-size: 0.95rem;
+  }
+}

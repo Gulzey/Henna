@@ -1,0 +1,79 @@
+.page {
+  min-height: 100vh;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.hero {
+  position: relative;
+  z-index: 5;
+  width: min(92%, 860px);
+  text-align: center;
+  color: #fff9f2;
+  animation: fadeUp 1s ease both;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8.2vw, 6rem);
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
+
+.buttons {
+  margin-top: 1.6rem;
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.buttons a {
+  text-decoration: none;
+  padding: 0.72rem 1.5rem;
+  border-radius: 999px;
+  transition: transform 250ms ease, background-color 250ms ease, color 250ms ease;
+}
+
+.primary {
+  background: #f7e8d9;
+  color: #2b221c;
+}
+
+.secondary {
+  border: 1px solid rgba(255, 248, 237, 0.7);
+  color: #fff9f2;
+}
+
+.buttons a:hover {
+  transform: translateY(-2px);
+}
+
+.infoCard {
+  margin: 2rem auto 0;
+  width: min(92%, 640px);
+  padding: 1.25rem;
+  background: rgba(14, 10, 8, 0.36);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+}
+
+.infoCard p {
+  margin: 0.65rem 0;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.4;
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
