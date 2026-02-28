@@ -10,24 +10,26 @@ function GalleryPage() {
 
   return (
     <main className={styles.page}>
-      <section className={styles.header}>
-        <h1>Gallery</h1>
-        <p>A curated look at bridal and event henna work by Hamda.</p>
-      </section>
+      <div className={styles.content}>
+        <section className={styles.header}>
+          <h1>Gallery</h1>
+          <p>A curated look at bridal and event henna work by Hamda.</p>
+        </section>
 
-      <section className={styles.grid}>
-        {hennaImages.map((image, imgIndex) => (
-          <button
-            className={styles.card}
-            type="button"
-            key={image.src}
-            onClick={() => setIndex(imgIndex)}
-            aria-label={`Open image: ${image.alt}`}
-          >
-            <img src={image.src} alt={image.alt} loading="lazy" />
-          </button>
-        ))}
-      </section>
+        <section className={styles.grid}>
+          {hennaImages.map((image, imgIndex) => (
+            <button
+              className={styles.card}
+              type="button"
+              key={image.src}
+              onClick={() => setIndex(imgIndex)}
+              aria-label={`Open image: ${image.alt}`}
+            >
+              <img src={image.src} alt={image.alt} loading="lazy" />
+            </button>
+          ))}
+        </section>
+      </div>
 
       <Lightbox open={index >= 0} close={() => setIndex(-1)} index={index} slides={slides} />
     </main>

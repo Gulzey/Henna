@@ -1,8 +1,10 @@
 import styles from "./ContactPage.module.css";
+import HeroBackground from "../components/HeroBackground";
 
 function ContactPage() {
   return (
     <main className={styles.page}>
+      <HeroBackground />
       <section className={styles.card}>
         <h1>Get in Touch</h1>
         <p className={styles.subtitle}>
